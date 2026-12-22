@@ -28,7 +28,9 @@ An open-source Windows app for Amazon S3, Cloudflare R2, Backblaze B2, MinIO, Wa
 
 ## Quick start
 
-Requires Windows 10/11 and the [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0).
+Download the zip from the [latest release](https://github.com/thinhtran383/bucketdesk/releases/latest), extract it and run `bucketdesk.exe`. No .NET install needed. The exe is not code-signed, so SmartScreen may show a warning.
+
+To build from source you need Windows 10/11 and the [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0).
 
 ```powershell
 git clone https://github.com/thinhtran383/bucketdesk.git

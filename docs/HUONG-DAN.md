@@ -9,7 +9,7 @@ nén + mã hoá phía máy trước khi upload, kéo file thẳng ra Explorer, q
 
 ## Chạy
 
-1. Build từ mã nguồn (xem [Build từ mã nguồn](#build-từ-mã-nguồn)), rồi chép thư mục `dist` tới nơi bạn muốn, ví dụ `C:\Tools\BucketDesk`.
+1. Tải file zip từ [bản phát hành mới nhất](https://github.com/thinhtran383/bucketdesk/releases/latest) và giải nén vào một thư mục, ví dụ `C:\Tools\BucketDesk`.
 2. Chạy `bucketdesk.exe`. Máy chạy không cần cài .NET (bản build mặc định đã kèm runtime).
 3. Lần đầu Windows SmartScreen có thể cảnh báo vì exe chưa ký số: bấm **More info → Run anyway**.
 4. Bấm **Tài khoản → Thêm tài khoản**, chọn nhà cung cấp, nhập access key / secret key, bấm **Kiểm tra kết nối**, rồi **Lưu**.

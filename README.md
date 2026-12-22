@@ -14,7 +14,7 @@
 [![MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/thinhtran383/bucketdesk?style=flat&logo=github&color=f5b301)](https://github.com/thinhtran383/bucketdesk/stargazers)
 
-[**Bắt đầu nhanh**](#-bắt-đầu-nhanh) · [**Tính năng**](#-tính-năng) · [**Dòng lệnh**](#-dòng-lệnh) · [**Hướng dẫn đầy đủ**](docs/HUONG-DAN.md) · [**English**](README.en.md)
+[**⬇️ Tải về**](https://github.com/thinhtran383/bucketdesk/releases/latest) · [**Bắt đầu nhanh**](#-bắt-đầu-nhanh) · [**Tính năng**](#-tính-năng) · [**Dòng lệnh**](#-dòng-lệnh) · [**Hướng dẫn đầy đủ**](docs/HUONG-DAN.md) · [**English**](README.en.md)
 
 <br>
 
@@ -32,6 +32,14 @@
 
 ## 🚀 Bắt đầu nhanh
 
+1. Tải file zip từ [bản phát hành mới nhất](https://github.com/thinhtran383/bucketdesk/releases/latest) và giải nén.
+2. Chạy `bucketdesk.exe`, không cần cài .NET.
+3. Bấm **Tài khoản → Thêm tài khoản**, chọn nhà cung cấp, nhập key, **Kiểm tra kết nối** rồi **Lưu**.
+
+File exe chưa ký số nên Windows SmartScreen có thể cảnh báo ở lần chạy đầu.
+
+### Tự build
+
 Cần Windows 10/11 và [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0).
 
 ```powershell
@@ -40,8 +48,6 @@ cd bucketdesk
 .\build.ps1
 .\dist\bucketdesk.exe
 ```
-
-Sau đó bấm **Tài khoản → Thêm tài khoản**, chọn nhà cung cấp, nhập key, **Kiểm tra kết nối** rồi **Lưu**.
 
 `dist\bucketdesk.exe` đã kèm runtime, chép sang máy khác chạy được mà không cần cài .NET.
 Build bị lỗi? Xem [cách xử lý](docs/HUONG-DAN.md#build-từ-mã-nguồn).
@@ -69,7 +75,7 @@ Dịch vụ khác, kể cả nhà cung cấp trong nước: nhập endpoint S3 c
 
 ## 💻 Dòng lệnh
 
-`bd` dùng chung tài khoản đã lưu trong ứng dụng, tiện cho script và Task Scheduler. Chạy trong thư mục `dist`:
+`bd` dùng chung tài khoản đã lưu trong ứng dụng, tiện cho script và Task Scheduler. Chạy trong thư mục chứa `bucketdesk.exe`:
 
 ```powershell
 # Xem trước việc sao lưu, chưa thay đổi gì
