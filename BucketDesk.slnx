@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BucketDesk.Core/BucketDesk.Core.csproj" />
+    <Project Path="src/BucketDesk/BucketDesk.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/BucketDesk.Tests/BucketDesk.Tests.csproj" />
+  </Folder>
+</Solution>
