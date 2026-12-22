@@ -6,11 +6,12 @@
 
 **Quản lý mọi kho S3 của bạn như đang dùng Explorer.**
 
-Ứng dụng Windows gọn gàng, giao diện tiếng Việt, cho Amazon S3, Cloudflare R2, Backblaze B2, MinIO, Wasabi<br>và các dịch vụ tương thích S3 khác.
+Ứng dụng Windows mã nguồn mở, giao diện tiếng Việt, cho Amazon S3, Cloudflare R2, Backblaze B2, MinIO, Wasabi<br>và các dịch vụ tương thích S3 khác.
 
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4)
 ![.NET 10](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-WinForms-239120)
+[![MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/thinhtran383/bucketdesk?style=flat&logo=github&color=f5b301)](https://github.com/thinhtran383/bucketdesk/stargazers)
 
 [**Bắt đầu nhanh**](#-bắt-đầu-nhanh) · [**Tính năng**](#-tính-năng) · [**Dòng lệnh**](#-dòng-lệnh) · [**Hướng dẫn đầy đủ**](docs/HUONG-DAN.md) · [**English**](README.en.md)
@@ -95,6 +96,10 @@ CloudFront, đăng nhập AWS SSO, sửa Object Lock / legal hold, tự khôi ph
 ## 🤝 Đóng góp
 
 Gặp lỗi hoặc có ý tưởng? [Mở issue](https://github.com/thinhtran383/bucketdesk/issues). Pull request luôn được chào đón.
+
+## 📄 Giấy phép
+
+[MIT](LICENSE)
 
 <div align="center">
 

@@ -6,7 +6,7 @@
 
 **Manage all your S3 storage as if it were Windows Explorer.**
 
-A Windows desktop app for Amazon S3, Cloudflare R2, Backblaze B2, MinIO, Wasabi and other S3-compatible services.
+An open-source Windows app for Amazon S3, Cloudflare R2, Backblaze B2, MinIO, Wasabi and other S3-compatible services.
 
 [Tiếng Việt](README.md)
 
@@ -38,5 +38,7 @@ cd bucketdesk
 ```
 
 Saved credentials are encrypted with Windows DPAPI for your Windows user.
+
+Released under the [MIT License](LICENSE).
 
 If BucketDesk is useful to you, please consider giving it a ⭐.
